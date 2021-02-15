@@ -1,2 +1,2 @@
 This is a test\
-    ![rwgwr](rgwrg)
+    ![image_description](graph.jpg)
